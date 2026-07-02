@@ -37,7 +37,7 @@ const UserContext = ({ children }) => {
   }, []);
   return (
     <UserDataContext.Provider
-      value={{ userData, setUserData,edit,setEdit,post,setPost,postData,setPostData }}
+      value={{ userData, setUserData,edit,setEdit,post,setPost, getPost,postData,setPostData }}
     >
       {children}
     </UserDataContext.Provider>

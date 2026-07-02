@@ -59,7 +59,7 @@ const Home = () => {
           </div>
         </div>
         <div className='w-[50%] flex flex-col gap-[20px] '>
-          <div className='w-full h-[150px] shadow-lg rounded-lg flex flex-col bg-white'>
+          <div className='w-full h-[120px] shadow-lg rounded-lg flex flex-col bg-white'>
             <div className='flex gap-[10px] items-center p-[10px]'>
               <img src={userData.profileImage || dp} alt="profileImage" className='w-13 h-13 rounded-full object-cover border cursor-pointer' />
               <input type="text" placeholder='Start a post' className='border-black border-2 rounded-full w-[90%] p-[12px] h-[40px] hover:bg-gray-100 font-semibold' onClick={()=>setPost(true)}/>

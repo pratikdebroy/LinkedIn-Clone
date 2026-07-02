@@ -39,7 +39,7 @@ const Navbar = () => {
     <MdWork size={32} className='cursor-pointer'/>
     <BsChatDotsFill size={32} className='cursor-pointer'/>
     <IoNotifications size={32} className='cursor-pointer'/>
-    <img src={userData.profileImage} alt="dp" onClick={()=>setToggle(!toggle)} className="relative w-10 h-10 rounded-full object-cover border cursor-pointer" />
+    <img src={userData.profileImage || dp} alt="dp" onClick={()=>setToggle(!toggle)} className="relative w-10 h-10 rounded-full object-cover border cursor-pointer" />
   </div>
   <div className='flex ml-30 gap-10 items-center'>
    <span className='text-yellow-700 cursor-pointer'>Buy Premium</span>
